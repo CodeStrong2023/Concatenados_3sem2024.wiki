@@ -37,7 +37,7 @@
 
 > OBJETIVO: Comprender la diferencia entre ambos metodos
 
-PARTE 1
+> PARTE 1
 
 13.1 Validaciones en atributos
 
@@ -55,7 +55,7 @@ PARTE 1
 
 13.8 Commit de la clase: clase-13-abstract
 
-PARTE 2
+> PARTE 2
 
 14.1 Creación de variables de clase
 
