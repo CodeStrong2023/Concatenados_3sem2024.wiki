@@ -1,9 +1,6 @@
-
-
-
 > > > **CLASE 1**
 
-> > Miércoles 3/04 - Programación III - Laboratorio Java
+> > Miércoles 3/04 - Programación III - Java (Laboratorio Java)
 
 > OBJETIVO: Diagrama de Clase UML para este laboratorio: hicimos este diagrama en VSC
 
@@ -41,14 +38,13 @@
 
 > > > **CLASE 1**
 
-> > Lunes 8/04 - Laboratorio III - Java (Ciclos)
+> > Lunes 8/04 - Laboratorio III - JavaScript (Ciclos)
 
 > OBJETIVO: Todos los ejercicio hechos en otros lenguajes traerlos aquí con la sintaxis de JavaScript (Ejercicios de ciclos)
 
 1.1 Ciclo While
 
 1.2 Ciclo do While
-
 
 1.3 Ciclo For
 
@@ -57,5 +53,3 @@
 1.5 Palabra reservada Continue
 
 1.6 Etiquetas Labels
-
-
