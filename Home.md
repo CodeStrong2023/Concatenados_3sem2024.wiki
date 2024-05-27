@@ -4,3 +4,11 @@ Creamos repositorios de cada integrante, complementamos creando un proyecto y da
 
 Semanas finalizadas:
 `Semana 1`
+Semanas finalizadas:
+`Semana 2`
+Semanas finalizadas:
+`Semana 3`
+Semanas finalizadas:
+`Semana 4`
+Semanas finalizadas:
+`Semana 5`
