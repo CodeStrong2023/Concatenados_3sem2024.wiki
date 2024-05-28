@@ -35,7 +35,7 @@
 
 
 
-> > > **CLASE 4**
+> > > **CLASE 5**
 
 > > Lunes 6/05 - Laboratorio III - JavaScript (Objetos Parte 2)
 
