@@ -16,3 +16,6 @@ Semanas finalizadas:
 
 Semanas finalizadas:
 `Semana 5`
+
+Semanas finalizadas:
+`Semana 6`
