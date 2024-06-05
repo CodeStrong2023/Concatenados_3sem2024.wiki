@@ -1,4 +1,5 @@
-![](file:///D:/Selene/Desktop/Captura%20de%20pantalla%202024-06-04%20220900.png)
+
+![Captura de pantalla 2024-06-04 220900](https://github.com/CodeStrong2023/Concatenados_3sem2024/assets/130080466/b5ec6558-14f9-44e6-803e-65bd0d33348e)
 
 Welcome to the Concatenados_3sem2024 wiki!
 
