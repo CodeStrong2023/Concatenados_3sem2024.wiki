@@ -1,3 +1,5 @@
+![](file:///D:/Selene/Desktop/Captura%20de%20pantalla%202024-06-04%20220900.png)
+
 Welcome to the Concatenados_3sem2024 wiki!
 
 Creamos repositorios de cada integrante, complementamos creando un proyecto y dando las tareas de cada semana, de modo cíclico. Además creamos una guía en la wiki para cada semana. 
