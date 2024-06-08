@@ -20,5 +20,8 @@ Semanas finalizadas:
 Semanas finalizadas:
 `Semana 6`
 
+Semanas finalizadas:
+`Semana 7`
+
 
 ![Captura de pantalla 2024-06-04 220900](https://github.com/CodeStrong2023/Concatenados_3sem2024/assets/130080466/b5ec6558-14f9-44e6-803e-65bd0d33348e)
