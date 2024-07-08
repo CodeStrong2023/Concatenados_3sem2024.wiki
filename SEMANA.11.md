@@ -1,6 +1,6 @@
 > > > *CLASE 11*
 
-> > Miércoles 19/0 - Programación III - Java (Proyecto estudiantes Parte 1)
+> > Miércoles 19/06 - Programación III - Java (Proyecto estudiantes Parte 1)
 
 > OBJETIVO: Avanzando en el juego: La Leyenda de Aang el Avatar.
 
